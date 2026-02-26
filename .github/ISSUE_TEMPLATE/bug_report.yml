@@ -33,11 +33,13 @@ body:
     attributes:
       label: Component
       options:
-        - Backend (FastAPI / LanceDB)
-        - Plugin (OpenCode integration)
-        - Frontend (dashboard)
+        - Plugin (core memory system)
+        - CLI (install, status, commands)
+        - Extraction (memory extraction pipeline)
+        - Retrieval (search, ranking, injection)
         - Benchmark
         - CI/CD
+        - Documentation
         - Other
     validations:
       required: true

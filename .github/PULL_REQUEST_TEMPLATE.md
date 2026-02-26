@@ -1,26 +1,26 @@
-## Summary
+## What
 
-<!-- 1–3 bullet points describing what this PR does and why -->
+<!-- Brief description of the change -->
 
--
+## Why
 
-## Related issue
+<!-- Motivation / issue link -->
 
-<!-- Link the issue this PR resolves. Use "Closes #N" to auto-close on merge -->
+## Component
 
-Closes #
-
-## Changes
-
-<!-- Brief description of what changed and the approach taken -->
+<!-- Which part of codexfi does this touch? -->
+- [ ] Plugin (core — extraction, storage, injection)
+- [ ] Dashboard (embedded web UI)
+- [ ] CLI (install, config, dashboard commands)
+- [ ] Embedder (Voyage AI integration)
+- [ ] Benchmark
+- [ ] CI/CD
+- [ ] Docs
 
 ## Testing
 
-<!-- How was this tested? Benchmark run name, manual test, unit test, etc. -->
+<!-- How was this tested? -->
 
-## Checklist
+## Notes
 
-- [ ] Label(s) added
-- [ ] Issue linked above
-- [ ] Benchmark run completed (if touching retrieval, backend, or prompts)
-- [ ] No secrets or hardcoded paths introduced
+<!-- Anything reviewers should know -->
